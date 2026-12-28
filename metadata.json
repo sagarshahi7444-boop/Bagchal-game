@@ -1,0 +1,6 @@
+{
+  "name": "Bagh Chal",
+  "description": "Traditional Nepali Bagh Chal (बाघचाल) strategy board game featuring Player vs Player, intelligent multi-difficulty AI, smooth animations, sound effects, and full English & Nepali support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
